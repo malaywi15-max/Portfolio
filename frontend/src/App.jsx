@@ -1,3 +1,4 @@
+import { SpeedInsights } from "@vercel/speed-insights/react";
 const skills = [
   'HTML5',
   'CSS3',
@@ -213,5 +214,3 @@ function App() {
 }
 
 export default App
-/ /   t r i g g e r   r e d e p l o y  
- 
