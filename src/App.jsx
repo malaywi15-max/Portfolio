@@ -1,4 +1,3 @@
-import { SpeedInsights } from "@vercel/speed-insights/react";
 const skills = [
   'HTML5',
   'CSS3',
